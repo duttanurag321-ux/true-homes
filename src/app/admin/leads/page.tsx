@@ -76,7 +76,7 @@ export default async function AdminLeadsPage({
                     <td className="px-4 py-3">
                       <Link href={`/admin/leads/${lead.id}`} className="flex items-center gap-2 font-medium text-slate-900">
                         {lead.name}
-                        {lead.is_possible_duplicate && <AlertTriangle className="h-3.5 w-3.5 text-amber-500" titleAccess="Possible duplicate" />}
+                        {lead.is_possible_duplicate && <AlertTriangle className="h-3.5 w-3.5 text-amber-500" aria-label="Possible duplicate" />}
                       </Link>
                     </td>
                     <td className="px-4 py-3 text-slate-500">{lead.phone}</td>
